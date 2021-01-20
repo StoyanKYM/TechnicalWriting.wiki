@@ -3,9 +3,11 @@ Lizards are a widespread group of squamate reptiles, with over 6,000 species, ra
 This guide will help you to take better care of your lizard.
 
 # Table of Contents
-1.[Prerequisites](#Prerequisites)
-2.[Lizard Basics](#Lizard-Basics)
-3.[Types of lizards](#Types-of-lizards)
+1. [Prerequisites](#Prerequisites)
+2. [Lizard Basics](#Lizard-Basics)
+3. [Types of lizards](#Types-of-lizards)
+4. [Cool Lizard](#This-is-a-cool-lizard)
+5. [References](#References)
 
 # Prerequisites
 1. Fish tank
