@@ -1,4 +1,3 @@
-Welcome to the TechnicalWriting wiki!
-# new text
-## second text
-### third text
+# Overview
+Lizards are a widespread group of squamate reptiles, with over 6,000 species, ranging across all continents except Antarctica, as well as most oceanic island chains. 
+This guide will help you to take better care of your lizard.
