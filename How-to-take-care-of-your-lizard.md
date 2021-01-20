@@ -2,7 +2,7 @@
 Lizards are a widespread group of squamate reptiles, with over 6,000 species, ranging across all continents except Antarctica, as well as most oceanic island chains. 
 This guide will help you to take better care of your lizard.
 
-# Table of contents
+# Table of Contents
 1.[Prerequisites](#Prerequisites)
 2.[Lizard Basics](#Lizard-Basics)
 3.[Types of lizards](#Types-of-lizards)
@@ -27,5 +27,5 @@ Lizard care is very detailed, and because lizards are all so different from each
 # Types of lizards
 | Lizard Type | Description
 --- | ---
-| Chameleon | text
-| Gecko | text
+| Chameleon | Chameleons or chamaeleons (family Chamaeleonidae) are a distinctive and highly specialized clade of Old World lizards with 202 species described as of June 2015
+| Gecko | Geckos are small lizards belonging to the infraorder Gekkota, found in warm climates throughout the world. They range from 1.6 to 60 cm (0.64 to 24 inches).
