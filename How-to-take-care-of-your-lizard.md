@@ -7,3 +7,18 @@ This guide will help you to take better care of your lizard.
 2. Plenty of water
 3. Appropriate food(small insects)
 4. Interest in reptiles
+
+## What do Lizards Eat?
+All lizards feed every day, and some species do well on non-living commercial food, while others will require live prey as part of their diet. Some lizards even have specialized diets that may be difficult to acquire. A lizard diet consists of waxworms, mealworms, and roaches.
+
+## What Should My Lizard’s Habitat Be?
+Lizards require a specific amount of space to thrive and it’s important to figure out what yours will need before bringing him home. Find out what the size of your lizard will be as an adult, and start from there.
+
+## Can Lizards Live Together?
+Lizard care is very detailed, and because lizards are all so different from each other, it’s not a given that yours will want to share its habitat with another lizard.
+
+# Types of lizards
+| Lizard Type | Description
+--- | ---
+| Chameleon | text
+
