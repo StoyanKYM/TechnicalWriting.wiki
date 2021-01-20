@@ -29,3 +29,7 @@ Lizard care is very detailed, and because lizards are all so different from each
 --- | ---
 | Chameleon | Chameleons or chamaeleons (family Chamaeleonidae) are a distinctive and highly specialized clade of Old World lizards with 202 species described as of June 2015
 | Gecko | Geckos are small lizards belonging to the infraorder Gekkota, found in warm climates throughout the world. They range from 1.6 to 60 cm (0.64 to 24 inches).
+
+# Reference
+## Summary
+It is not easy to take care of a lizard. Have a conversation with a veterinarian who specializes in reptiles and/or lizards to help fill in any blanks you may have when it comes to interacting with or caring for your lizard.
