@@ -33,7 +33,7 @@ Lizard care is very detailed, and because lizards are all so different from each
 | Gecko | Geckos are small lizards belonging to the infraorder Gekkota, found in warm climates throughout the world. They range from 1.6 to 60 cm (0.64 to 24 inches).
 
 ### This is a cool lizard
-
+![Cool Lizard](https://github.com/StoyanKYM/TechnicalWriting/blob/main/cool%20lizard.jpg)
 
 # Reference
 ## Summary
