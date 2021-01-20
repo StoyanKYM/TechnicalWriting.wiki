@@ -7,7 +7,7 @@ This guide will help you to take better care of your lizard.
 2. [Lizard Basics](#Lizard-Basics)
 3. [Types of lizards](#Types-of-lizards)
 4. [Cool Lizard](#This-is-a-cool-lizard)
-5. [References](#References)
+5. [Reference](#Reference)
 
 # Prerequisites
 1. Fish tank
