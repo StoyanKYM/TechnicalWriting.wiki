@@ -8,6 +8,8 @@ This guide will help you to take better care of your lizard.
 3. Appropriate food(small insects)
 4. Interest in reptiles
 
+# Lizard Basics
+
 ## What do Lizards Eat?
 All lizards feed every day, and some species do well on non-living commercial food, while others will require live prey as part of their diet. Some lizards even have specialized diets that may be difficult to acquire. A lizard diet consists of waxworms, mealworms, and roaches.
 
@@ -21,4 +23,4 @@ Lizard care is very detailed, and because lizards are all so different from each
 | Lizard Type | Description
 --- | ---
 | Chameleon | text
-
+| Gecko | text
