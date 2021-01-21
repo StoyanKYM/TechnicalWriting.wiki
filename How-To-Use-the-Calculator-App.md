@@ -56,6 +56,10 @@ To switch between modes, click the menu button at the top left and then select a
 
 ![Switch modes](https://github.com/StoyanKYM/TechnicalWriting/blob/main/modes.png)
 
+# Reference
+For more information about the different modes, click on the following email
+
+[tqnatabulgaria@gmail.com](mailto:tqnatabulgaria@gmail.com) OR [thunder_game@abv.bg](mailto:thunder_game@abv.bg)
 
 
 
