@@ -53,7 +53,9 @@ As you will see below the calculator has many options to choose from, depending 
 | The Standard mode is useful for basic math operations like adding, subtracting, multiplying, and dividing | Scientific mode expands on the Standard mode. In addition it contains functions like log, modulo, exponent, trigonometric degrees, and SIN, COS, and TAN. | The Programmer mode adds the ability to switch between different number systems—binary, decimal, hexadecimal, and octal | The Date Calculation calculates the difference between two specific dates. |
 
 To switch between modes, click the menu button at the top left and then select a mode from the options below.
+
 ![Switch modes](https://github.com/StoyanKYM/TechnicalWriting/blob/main/modes.png)
+
 
 
 
