@@ -50,7 +50,7 @@ As you will see below the calculator has many options to choose from, depending 
 
 | Standard Mode  | Scientific Mode | Programmer Mode | Date Calculation |
 | --- | --- | --- | --- |
-| The Standard mode is useful for basic math operations like adding, subtracting, multiplying, and dividing | Scientific mode expands on the Standard mode. In addition it contains functions like log, modulo, exponent, trigonometric degrees, and SIN, COS, and TAN. | The Programmer mode adds the ability to switch between different number systems—binary, decimal, hexadecimal, and octal | The Date Calculation calculates the difference between two specific dates. |
+| The Standard mode is useful for basic math operations like adding, subtracting, multiplying, and dividing. | Scientific mode expands on the Standard mode. In addition it contains functions like log, modulo, exponent, trigonometric degrees, and SIN, COS, and TAN. | The Programmer mode adds the ability to switch between different number systems—binary, decimal, hexadecimal, and octal. | The Date Calculation calculates the difference between two specific dates. |
 
 To switch between modes, click the menu button at the top left and then select a mode from the options below.
 
