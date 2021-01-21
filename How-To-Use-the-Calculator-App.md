@@ -48,11 +48,6 @@ To delete an individual entry, right-click it and then click the “Delete” co
 # Switching modes
 As you will see below the calculator has many options to choose from, depending on your needs.
 
-| Standard Mode | Scientific Mode | Programmer Mode | Date Calculation |
-| --------------- | --------------- | --------------- |
-| The Standard mode is useful for basic math operations like adding, subtracting, multiplying, and dividing | Scientific mode expands on the Standard mode, giving you the additional functions you’d find on a typical scientific calculator. In addition it contains functions like log, modulo, exponent, trigonometric degrees, and SIN, COS, and TAN. | This mode is designed for programmers. It adds the ability to switch between different number systems—binary, decimal, hexadecimal, and octal | The Date Calculation lets you calculate the difference between two specific dates. |
-
-| Header 1  | Another header here | This is a long header |
-| --- | --- | --- |
-| Some data | Some more data | data | 
-| data | Some long data here | more data | 
+| Standard Mode  | Scientific Mode | Programmer Mode | Date Calculation |
+| --- | --- | --- | --- |
+| The Standard mode is useful for basic math operations like adding, subtracting, multiplying, and dividing | Scientific mode expands on the Standard mode. In addition it contains functions like log, modulo, exponent, trigonometric degrees, and SIN, COS, and TAN. | adds the ability to switch between different number systems—binary, decimal, hexadecimal, and octal | The Date Calculation calculates the difference between two specific dates. |
