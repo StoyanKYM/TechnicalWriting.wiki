@@ -6,5 +6,10 @@ Microsoft Excel is a spreadsheet developed by Microsoft and it is part of Micros
 - Basic Computer Literacy(dragging, clicking, double-clicking)
 - Microsoft Excel Software Installed(If you have Windows OS you already have Microsoft Office Installed by default)
 
-## Opening Microsoft Excel
+### Example
+Picture of a spreadsheet
 
+## Opening Microsoft Excel
+There are many ways to open Excel. 
+1. Press the search tab on the bottom left of your screen, next to the windows icon and type Excel. Click on the Excel icon.
+2. Press the "Windows key" on your keyboard and type Excel. Click on the Excel icon. The "Windows Key" is located on the bottom left of your keyboard(between "CTRL" and "ALT" key)
