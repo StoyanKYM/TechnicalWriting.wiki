@@ -16,4 +16,8 @@ There are many ways to open Excel.
 3. Click the Windows icon on the bottom left of your screen, then navigate to Excel. 
 
 ## Creating Workbook in Excel
-Excel offers many templates. To create blank workbook click "Празна работна книга"
+Excel offers many templates. To create blank workbook double-click "Празна работна книга"
+
+## Layout
+| Tab | Ribbon | Group |
+| --- | --- | --- |
