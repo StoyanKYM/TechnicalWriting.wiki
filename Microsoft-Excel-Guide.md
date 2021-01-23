@@ -19,6 +19,6 @@ There are many ways to open Excel.
 Excel offers many templates. To create blank workbook double-click "Празна работна книга"
 
 ## Layout
-Excel layout is similar to many Office Applications and consists of
+Excel layout is similar to many Office Applications and consists of:
 | Tab | Ribbon | Group | 
-| Tabs are used to navigate between different sections  | Ribbons hold various options and tools | Each ribbon is divided into Groups. Groups are combination of similar options and tools | --- |
+| Tabs are used to navigate between different sections  | Ribbons hold various options and tools | Each ribbon is divided into Groups. Groups are combination of similar options and tools |
