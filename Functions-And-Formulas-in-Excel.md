@@ -25,12 +25,20 @@ Picture Example
 | Max | text |
 | Count | text |
 
-### Numbers Addition
+### Basic Operations
 To add numbers in a Excel:
 1. Click on a empty cell.
 2. Type the equal sign "=". 
-3. Click the first number you want to add.(Cell name should appear next to the "=" sign).
+3. Click the first number you want to add.(Cell name should appear next to the "=" sign when you click on the first number).
 4. Type the "+" sign.
 5. Click on the second number you want to add.
 6. Press enter.
+
 **Note: The procedure for Subtraction, Multiplication, Division of numbers is the same.**
+
+### Sum Function
+To Sum more than two numbers in Excel:
+1. Click on a empty cell.
+2. Type the equal sign "=". 
+3. Highlight(click and drag) all the cells you want to sum.
+4. Press Enter
