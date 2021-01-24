@@ -32,6 +32,8 @@ Excel layout is similar to many Office Applications and consists of:
 
 # Reference List
 
+To learn how to use Excel efficiently, check the following guides.
+
 Excel Basics:
 
 * [Basics of Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Microsoft-Excel-Basics)
