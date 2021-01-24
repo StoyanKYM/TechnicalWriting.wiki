@@ -1,5 +1,5 @@
-# Overview
-To work efficient in Excel you need to know what are the main components and terminology that make up worksheet.
+# Fundamentals of Excel
+To work efficient in Excel you need to know what are the main components and terminology that make up a worksheet.
 In this section you will learn what are the fundamentals of Excel.
 
 # Components
