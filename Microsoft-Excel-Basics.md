@@ -56,7 +56,7 @@ To save and share your work for future modifications click "File", then "Save as
 # Reference
 To learn advanced topics in Excel you can check the following guides.
 
-* [Functions in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Functions-And-Formulas-in-Excel)
+* [Functions and Formulas in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Functions-And-Formulas-in-Excel)
 * [Tables in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Tables-in-Excel)
 * [Filtering in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Filtering-in-Excel)
 
