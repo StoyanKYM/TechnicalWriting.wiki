@@ -23,13 +23,11 @@ By default Excel starts with one Sheet. Sheet or Sheets add up to a workbook.
 # Cell operations
 
 ## Data entry
-## To input data into a cell, press on the cell and type what you wish.
+To input data into a cell, press on the cell and type what you wish.
 
 ## Cell space
 If the text inside the cell is too big. Click in the right part of the cell name and slide it.
 
-## Data redacting
-To redact data in a cell, double-click on it.
 
 ## Navigation
 To navigate to the different cells, you can press:
@@ -38,6 +36,12 @@ To navigate to the different cells, you can press:
 * Shift + Enter = to go one cell up
 * Tab - to go one cell right
 * Shift + Tab - to go one cell left
+
+## Data redacting
+To redact data in a cell, double-click on it.
+
+### Saving
+To save and share your work for future modifications click "File", then "Save as" and pick preferred directory.
 
 # Reference
 
