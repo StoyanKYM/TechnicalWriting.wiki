@@ -48,7 +48,7 @@ To navigate to the different cells, you can press:
 * Shift + Tab - to go one cell left
 
 ## Data redacting
-To redact data in a cell, double-click on it.
+To change the data in a cell, double-click on it and type as you wish.
 
 # Saving
 To save and share your work for future modifications click "File", then "Save as" and pick preferred directory.
