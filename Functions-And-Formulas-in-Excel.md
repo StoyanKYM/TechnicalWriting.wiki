@@ -29,7 +29,7 @@ If you want the full list of functions in Excel, you can go to the [Official Mic
 ### Operations
 To add/subtract/multiply/divide numbers in a Excel:
 
-[Number Operations](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/inforgraphic.png)
+![Number Operations](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/inforgraphic.png)
 
 ### Sum Function
 To Sum more than two numbers in Excel:
