@@ -7,6 +7,7 @@ Microsoft Excel is a spreadsheet developed by Microsoft and it is part of Micros
 - Microsoft Excel Software Installed(If you have Windows OS you already have Microsoft Office Installed by default)
 
 ### Example of Spreadsheet
+
 ![Example of a Spreadsheet](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/basic%20sheet01.png)
 
 ## Opening Microsoft Excel
@@ -19,6 +20,7 @@ Here are the easiest ways to open Excel in Windows 10.
 3. Click the Windows icon on the bottom left of your screen, then navigate to Excel with scrolling. Click the Excel icon.
 
 ## Creating Workbook in Excel
+
 Excel offers many pre-installed templates. To create blank workbook double-click "Empty Workbook"
 ![Create Empty Workbook](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/empty%20workbook01.png)
 
@@ -30,6 +32,9 @@ Excel layout is similar to many Office Applications and consists of:
 
 # Reference List
 
-Basics of Excel.
-Functions in Excel.
-Pivot Tables in Excel.
+Excel Basics:
+[Basics of Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Microsoft-Excel-Basics)
+
+Advanced Excel:
+[Functions and Formulas in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Functions-And-Formulas-in-Excel)
+[Tables in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Tables-in-Excel)
