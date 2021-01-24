@@ -20,3 +20,17 @@ Picture Example
 | Subtract | Used for number subtraction |
 | Multiply | Used for number multiplication |
 | Divide | Used for number division |
+| Sum | text |
+| Min | text |
+| Max | text |
+| Count | text |
+
+## Add
+To add numbers in a Excel:
+1. Click on a empty cell.
+2. Type the equal sign "=". 
+3. Click the first number you want to add.(Cell name should appear next to the "=" sign).
+4. Type the "+" sign.
+5. Click on the second number you want to add.
+6. Press enter.
+**Note: The procedure for Subtraction, Multiplication, Division of numbers is the same.**
