@@ -25,8 +25,9 @@ Picture Example
 | Max | text |
 | Count | text |
 
-## Basic Operations
-### Addition/Subtraction/Multiplication/Division
+## Basic Functions
+
+### Operations
 To add/subtract/multiply/divide numbers in a Excel:
 1. Click on a empty cell.
 2. Type the equal sign "=". 
@@ -34,8 +35,6 @@ To add/subtract/multiply/divide numbers in a Excel:
 4. Type the "+" sign.
 5. Click on the second number you want to add/subtract/multiply/divide.
 6. Press enter.
-
-**Note: The procedure for Subtraction, Multiplication, Division of numbers is the same.**
 
 ### Sum Function
 To Sum more than two numbers in Excel:
