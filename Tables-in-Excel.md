@@ -15,6 +15,8 @@ Picture
 
 3. Excel automatically selects the data. Check 'My table has headers' and click on OK.
 
+![Select data](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/select-data.png)
+
 _**As a result, formatted table is created.**_
 
 
