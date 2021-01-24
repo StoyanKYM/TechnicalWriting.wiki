@@ -34,11 +34,11 @@ Excel layout is similar to many Office Applications and consists of:
 
 To learn how to use Excel efficiently, check the following guides.
 
-Excel Basics:
+_Excel Basics:_
 
 * [Basics of Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Microsoft-Excel-Basics)
 
-Advanced Excel:
+**Advanced Excel:**
 
 * [Functions and Formulas in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Functions-And-Formulas-in-Excel)
 * [Tables in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Tables-in-Excel)
