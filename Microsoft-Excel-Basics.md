@@ -27,6 +27,8 @@ Range is a group of Cells. Ranges have names as well. This Range is called A7:D1
 ### Sheets
 By default Excel starts with one Sheet. Sheet or Sheets add up to a workbook.
 
+![Sheet](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/sheet.png)
+
 # Cell operations
 
 ## Data entry
@@ -35,6 +37,7 @@ To input data into a cell, press on the cell and type what you wish.
 ## Cell space
 If the text inside the cell is too big. Click in the right part of the cell name and slide it.
 
+![Drag](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/drag%20(2).png)
 
 ## Navigation
 To navigate to the different cells, you can press:
