@@ -11,13 +11,18 @@ Spreadsheets are used to store and manipulate data
 
 ### Rows and Columns
 Spreadsheets consist of numbered Rows and Columns.
+
 ![row](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/row.png) ![column](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/column.png)
 
 ### Cells
 The intersection of a Column and a Row produces a Cell. Every Cell has a name.
 
+![Cell](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/cell.png)
+
 ### Range
 Range is a group of Cells. Ranges have names as well. This Range is called ... because it starts at Column , Row and ends at Column, Row.
+
+![Range](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/range.png)
 
 ### Sheets
 By default Excel starts with one Sheet. Sheet or Sheets add up to a workbook.
