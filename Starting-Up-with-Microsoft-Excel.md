@@ -32,6 +32,8 @@ Excel layout is similar to many Office Applications and consists of:
 | --- | --- | --- | --- |
 | Tabs are used to navigate between different sections  | Ribbons hold various options and tools | Each ribbon is divided into Groups. Groups are combination of similar options and tools | A worksheet is a collection of cells where you keep and manipulate the data. Each Excel workbook can contain multiple worksheets. |
 
+![Layout](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/layout.png)
+
 # Reference List
 
 To learn how to use Excel efficiently, check the following guides.
