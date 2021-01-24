@@ -21,3 +21,12 @@ _**Result should be all the rows that are matching the criteria you are searchin
 6. To remove the filter, on the Data tab, in the Sort & Filter group, click Clear. To remove the filter and the arrows, click Filter.
 
 # Reference
+
+To learn advanced topics in Excel you can check the following guides.
+* [Functions and Formulas in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Functions-And-Formulas-in-Excel)
+* [Filtering in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Filtering-in-Excel)
+
+To get started with excel, click on the following link.
+
+* [Getting Started with Excel ](https://github.com/StoyanKYM/TechnicalWriting/wiki/Starting-Up-with-Microsoft-Excel)
+* [Basics of Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Microsoft-Excel-Basics)
