@@ -8,7 +8,7 @@ This guide will show you how to filter through large amounts of data using AutoF
 
 2. On the Data tab, in the Sort & Filter group, click Filter.
 
-_**Arrows should appear on the top of the columns**_
+_**Arrows should appear on the top of the columns**_.
 
 3. Click the arrow on the column you want to search from.
 
