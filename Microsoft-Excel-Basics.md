@@ -20,7 +20,7 @@ The intersection of a Column and a Row produces a Cell. Every Cell has a name.
 ![Cell](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/cell.png)
 
 ### Range
-Range is a group of Cells. Ranges have names as well. This Range is called ... because it starts at Column , Row and ends at Column, Row.
+Range is a group of Cells. Ranges have names as well. This Range is called A7:D12 because it starts at Column - A , Row - 7 and ends at Column - D, Row - 12.
 
 ![Range](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/range.png)
 
