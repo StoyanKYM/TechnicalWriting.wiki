@@ -20,7 +20,9 @@ Range is a group of Cells. Ranges have names as well. This Range is called ... b
 ### Sheets
 By default Excel starts with one Sheet. Sheet or Sheets add up to a workbook.
 
-# Data input
+# Cell operations
+
+## Data input
 ## To input data in a cell, press on the cell and type what you wish.
 
 ## Cell space
