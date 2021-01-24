@@ -20,6 +20,7 @@ Here are the easiest ways to open Excel in Windows 10.
 
 ## Creating Workbook in Excel
 Excel offers many pre-installed templates. To create blank workbook double-click "Empty Workbook"
+![Create Empty Workbook](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/empty%20workbook01.png)
 
 ## Layout
 Excel layout is similar to many Office Applications and consists of:
