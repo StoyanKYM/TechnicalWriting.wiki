@@ -5,7 +5,7 @@ In this section you will learn what are the fundamentals of Excel.
 # Components
 
 ### Spreadsheets
-Spreadsheets are used to store and manipulate data
+Spreadsheets are used to store and manipulate data.
 
 ![Basic Spreadsheet](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/basic%20sheet01.png)
 
