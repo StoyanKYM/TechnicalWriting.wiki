@@ -2,7 +2,7 @@
 A formula is an expression which calculates the value of a cell. Functions are predefined formulas and are already available in Excel.
 
 # Functions Overview
-Functions are used to get results from simple or complex tasks. There are many different functions like:
+Functions are used to get results from simple or complex tasks. There are many types functions like:
 * Mathematical functions
 * Logical functions
 * Text functions
@@ -55,3 +55,5 @@ To see the count of numbers in a given range:
 2. Type the equal sign "=", then type "COUNT(" (note the capital letters*).
 3. Highlight(click and drag) all the cells you want get result from.
 4. Press Enter.
+
+# Reference
