@@ -12,6 +12,8 @@ This guide will show you how to filter through large amounts of data using AutoF
 
 _**Arrows should appear on the top of the columns**_.
 
+![Arrows](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/filter-arrows.png)
+
 3. Click the arrow on the column you want to search from.
 
 4. Click on Select All to clear all the check boxes, and click the check box you want to filter on.
@@ -21,6 +23,8 @@ _**Arrows should appear on the top of the columns**_.
 _**Result should be all the rows that are matching the criteria you are searching by.**_
 
 6. To remove the filter, on the Data tab, in the Sort & Filter group, click Clear. To remove the filter and the arrows, click Filter.
+
+![Remove filter](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/clear.png)
 
 # Reference
 
