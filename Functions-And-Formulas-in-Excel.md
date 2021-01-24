@@ -60,9 +60,8 @@ To see the count of numbers in a given range:
 
 **Result is the count of the numbers.**
 
-# Reference
+# Reference List
 To learn advanced topics in Excel you can check the following guides.
-
 
 * [Tables in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Tables-in-Excel)
 * [Filtering in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Filtering-in-Excel)
