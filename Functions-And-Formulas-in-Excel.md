@@ -19,10 +19,10 @@ If you want the full list of functions in Excel, you can go to the [Official Mic
 | Subtract (-) | Used for number subtraction |
 | Multiply (*) | Used for number multiplication |
 | Divide (/) | Used for number division |
-| Sum | text |
-| Min | text |
-| Max | text |
-| Count | text |
+| Sum | Sums all the numbers in a given range |
+| Min | Takes the minimal value number in a given range |
+| Max | Takes the maximal value number in a given range |
+| Count | Gets the total count of numbers in a given range |
 
 ## Basic Functions
 
@@ -40,11 +40,18 @@ To Sum more than two numbers in Excel:
 1. Click on a empty cell.
 2. Type the equal sign "=", then type "SUM(" (note the capital letters*).
 3. Highlight(click and drag) all the cells you want to sum.
-4. Press Enter
+4. Press Enter.
 
 ### Min/Max Function
 To see the Min/Max value in a range of numbers:
 1. Click on a empty cell.
 2. Type the equal sign "=", then type "MIN(" or "MAX(" (note the capital letters*).
 3. Highlight(click and drag) all the cells you want get result from.
-4. Press Enter
+4. Press Enter.
+
+### Count Function
+To see the count of numbers in a given range:
+1. Click on a empty cell.
+2. Type the equal sign "=", then type "COUNT(" (note the capital letters*).
+3. Highlight(click and drag) all the cells you want get result from.
+4. Press Enter.
