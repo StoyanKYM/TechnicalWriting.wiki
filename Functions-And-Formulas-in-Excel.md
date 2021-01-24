@@ -41,3 +41,10 @@ To Sum more than two numbers in Excel:
 2. Type the equal sign "=", then type "SUM(" (note the capital letters*).
 3. Highlight(click and drag) all the cells you want to sum.
 4. Press Enter
+
+### Min/Max Function
+To see the Min/Max value in a range of numbers:
+1. Click on a empty cell.
+2. Type the equal sign "=", then type "MIN(" or "MAX(" (note the capital letters*).
+3. Highlight(click and drag) all the cells you want get result from.
+4. Press Enter
