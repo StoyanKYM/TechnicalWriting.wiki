@@ -28,12 +28,8 @@ If you want the full list of functions in Excel, you can go to the [Official Mic
 
 ### Operations
 To add/subtract/multiply/divide numbers in a Excel:
-1. Click on a empty cell.
-2. Type the equal sign "=". 
-3. Click the first number you want to add/subtract/multiply/divide.(Cell name should appear next to the "=" sign when you click on the first number).
-4. Type the "+" sign.
-5. Click on the second number you want to add/subtract/multiply/divide.
-6. Press enter.
+
+[Number Operations](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/inforgraphic.png)
 
 ### Sum Function
 To Sum more than two numbers in Excel:
