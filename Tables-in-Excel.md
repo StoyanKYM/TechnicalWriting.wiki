@@ -21,11 +21,11 @@ _**As a result, formatted table is created.**_
 
 
 ### Sort a Table
-To sort alphabetically, execute the following step.
+To sort alphabetically, execute the following steps.
 
 * Click the arrow next to the column name and click Sort A to Z.
 
-To sort by value size, execute the following step.
+To sort by value size, execute the following steps.
 
 * Click the arrow next to the column name and click Sort Smallest to Largest.
 
@@ -34,7 +34,7 @@ _**Result is data sorted by criteria.**_
 ### Filter a Table
 To filter a table, execute the following steps.
 
-1. Click the arrow next to the column name and pick criteria.
+*  Click the arrow next to the column name and pick criteria.
 
 _**Result is data filtered by criteria.**_
 
@@ -46,6 +46,8 @@ To display a total row at the end of the table, execute the following steps.
 
 2. Click any cell in the last row to calculate the Total (Average, Count, Max, Min, Sum etc.) of a column.
 
+_**Result is the total of a column.**_
+
 # Reference
 
 To learn advanced topics in Excel you can check the following guides.
@@ -54,7 +56,7 @@ To learn advanced topics in Excel you can check the following guides.
 * [Functions and Formulas in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Functions-And-Formulas-in-Excel)
 * [Filtering in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Filtering-in-Excel)
 
-To get started with excel, click on the following link.
+To get started with excel, click on the following links.
 
 * [Getting Started with Excel ](https://github.com/StoyanKYM/TechnicalWriting/wiki/Starting-Up-with-Microsoft-Excel)
 * [Basics of Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Microsoft-Excel-Basics)
