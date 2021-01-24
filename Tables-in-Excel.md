@@ -32,7 +32,7 @@ _**Result is data sorted by criteria.**_
 ### Filter a Table
 To filter a table, execute the following steps.
 
-1. Click the arrow next to Country and only check USA.
+1. Click the arrow next to the column name and pick criteria.
 
 _**Result is data filtered by criteria.**_
 
