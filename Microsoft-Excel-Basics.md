@@ -11,6 +11,7 @@ Spreadsheets are used to store and manipulate data
 
 ### Rows and Columns
 Spreadsheets consist of numbered Rows and Columns.
+![row](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/row.png) ![column](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/column.png)
 
 ### Cells
 The intersection of a Column and a Row produces a Cell. Every Cell has a name.
