@@ -12,17 +12,17 @@ Functions are used to get results from simple or complex tasks. There are many t
 If you want the full list of functions in Excel, you can go to the [Official Microsoft Excel Functions Documentation](https://support.microsoft.com/en-us/office/excel-functions-by-category-5f91f4e9-7b42-46d2-9bd1-63f26a86c0eb)
 
 
-## Basic Mathematical Functions
+## Basic Mathematical Functions and Operations
 | Function | Description |
 | --- | --- |
-| Add (+) | Used for number addition |
-| Subtract (-) | Used for number subtraction |
-| Multiply (*) | Used for number multiplication |
-| Divide (/) | Used for number division |
-| Sum | Sums all the numbers in a given range |
-| Min | Takes the minimal value number in a given range |
-| Max | Takes the maximal value number in a given range |
-| Count | Gets the total count of numbers in a given range |
+| Add (+) | Used for addition of numbers |
+| Subtract (-) | Used for subtraction of numbers |
+| Multiply (*) | Used for multiplication of numbers |
+| Divide (/) | Used for division of numbers |
+| SUM | Sums all the numbers in a given range |
+| MIN | Takes the minimal value number in a given range |
+| MAX | Takes the maximal value number in a given range |
+| COUNT | Gets the total count of numbers in a given range |
 
 ## Basic Functions
 
