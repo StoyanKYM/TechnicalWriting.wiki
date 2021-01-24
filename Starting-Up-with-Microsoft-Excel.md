@@ -33,8 +33,11 @@ Excel layout is similar to many Office Applications and consists of:
 # Reference List
 
 Excel Basics:
-[Basics of Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Microsoft-Excel-Basics)
+
+* [Basics of Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Microsoft-Excel-Basics)
 
 Advanced Excel:
-[Functions and Formulas in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Functions-And-Formulas-in-Excel)
-[Tables in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Tables-in-Excel)
+
+* [Functions and Formulas in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Functions-And-Formulas-in-Excel)
+* [Tables in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Tables-in-Excel)
+* [Filtering in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Filtering-in-Excel)
