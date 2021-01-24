@@ -19,7 +19,7 @@ Here are the easiest ways to open Excel in Windows 10.
 3. Click the Windows icon on the bottom left of your screen, then navigate to Excel with scrolling. Click the Excel icon.
 
 ## Creating Workbook in Excel
-Excel offers many pre-installed templates. To create blank workbook double-click "Празна работна книга"
+Excel offers many pre-installed templates. To create blank workbook double-click "Empty Workbook"
 
 ## Layout
 Excel layout is similar to many Office Applications and consists of:
