@@ -7,7 +7,8 @@ This guide will show you how to filter through large amounts of data using AutoF
 1. Click any single cell inside a data set.
 
 2. On the Data tab, in the Sort & Filter group, click Filter.
-**Arrows should appear on the top of the columns**
+
+_**Arrows should appear on the top of the columns**_
 
 3. Click the arrow on the column you want to search from.
 
@@ -15,7 +16,7 @@ This guide will show you how to filter through large amounts of data using AutoF
 
 5. Click OK.
 
-Result should be all the rows that are matching the criteria you are searching by.
+_**Result should be all the rows that are matching the criteria you are searching by.**_
 
 6. To remove the filter, on the Data tab, in the Sort & Filter group, click Clear. To remove the filter and the arrows, click Filter.
 
