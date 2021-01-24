@@ -26,7 +26,7 @@ _**Result should be all the rows that are matching the criteria you are searchin
 
 ![Remove filter](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/clear.png)
 
-# Reference
+# Reference List
 
 To learn advanced topics in Excel you can check the following guides.
 * [Functions and Formulas in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Functions-And-Formulas-in-Excel)
