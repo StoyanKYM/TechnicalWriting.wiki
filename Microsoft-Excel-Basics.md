@@ -1,8 +1,8 @@
 # Overview
-In this section you will learn what are the fundamental components of Excel.
+To work efficient in Excel you need to know what are the main components and terminology that make up worksheet.
+In this section you will learn what are the fundamentals of Excel.
 
 # Components
-To work efficient in excel you need to know what are the main components/terminology that make up worksheet.
 
 ### Spreadsheets
 Spreadsheets are used to manipulate data
@@ -17,16 +17,22 @@ The intersection of a Column and a Row produces a Cell. Every Cell has a name.
 ### Range
 Range is a group of Cells. Ranges have names as well. This Range is called ... because it starts at Column , Row and ends at Column, Row.
 
+### Sheets
+By default Excel starts with one Sheet. Sheet or Sheets add up to a workbook.
+
 # Data input
 ## To input data in a cell, press on the cell and type what you wish.
+
 ## Cell space
 If the text inside the cell is too big. Click in the right part of the cell and slide it.
+
 ## Navigation
 To navigate to the different cells, you can press:
+
 * Enter - to go one cell down
 * Shift + Enter = to go one cell up
 * Tab - to go one cell right
 * Shift + Tab - to go one cell left
-### Sheets
-By default Excel starts with one Sheet. Sheet or Sheets add up to a workbook.
+
+
 
