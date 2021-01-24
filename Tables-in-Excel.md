@@ -39,3 +39,5 @@ To display a total row at the end of the table, execute the following steps.
 1. First, select a cell inside the table. Next, on the Design tab, in the Table Style Options group, check Total Row.
 
 2. Click any cell in the last row to calculate the Total (Average, Count, Max, Min, Sum etc.) of a column. For example, calculate the sum of the Sales column.
+
+# Reference
