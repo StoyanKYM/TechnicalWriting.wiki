@@ -25,7 +25,7 @@ To sort by any criteria wished, execute the following steps.
 
 _**Result is data sorted by criteria.**_
 
-Filter a Table
+### Filter a Table
 To filter a table, execute the following steps.
 
 1. Click the arrow next to Country and only check USA.
