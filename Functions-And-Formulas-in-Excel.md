@@ -1,7 +1,7 @@
 # What are functions and formulas in Excel
 A formula is an expression which calculates the value of a cell. Functions are predefined formulas and are already available in Excel.
 
-# Detailed Overview
+# Functions Overview
 Functions are used to get results from simple or complex tasks. There are many different functions like:
 * Mathematical functions
 * Logical functions
@@ -16,16 +16,16 @@ Picture Example
 ## Basic Mathematical Functions
 | Function | Description |
 | --- | --- |
-| Add | Used for number addition |
-| Subtract | Used for number subtraction |
-| Multiply | Used for number multiplication |
-| Divide | Used for number division |
+| Add(+) | Used for number addition |
+| Subtract(-) | Used for number subtraction |
+| Multiply(*) | Used for number multiplication |
+| Divide(/) | Used for number division |
 | Sum | text |
 | Min | text |
 | Max | text |
 | Count | text |
 
-## Add
+### Numbers Addition
 To add numbers in a Excel:
 1. Click on a empty cell.
 2. Type the equal sign "=". 
