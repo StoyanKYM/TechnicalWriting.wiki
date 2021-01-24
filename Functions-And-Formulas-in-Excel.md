@@ -59,7 +59,7 @@ To learn advanced topics in Excel you can check the following guides.
 * [Tables in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Tables-in-Excel)
 * [Filtering in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Filtering-in-Excel)
 
-To get started with excel, click on the following link.
+To get started with Excel, click on the following links.
 
 * [Getting Started with Excel ](https://github.com/StoyanKYM/TechnicalWriting/wiki/Starting-Up-with-Microsoft-Excel)
 * [Basics of Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Microsoft-Excel-Basics)
