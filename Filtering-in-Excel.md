@@ -30,7 +30,7 @@ _**Result should be all the rows that are matching the criteria you are searchin
 
 To learn advanced topics in Excel you can check the following guides.
 * [Functions and Formulas in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Functions-And-Formulas-in-Excel)
-* [Filtering in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Filtering-in-Excel)
+* [Tables in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Tables-in-Excel)
 
 To get started with excel, click on the following link.
 
