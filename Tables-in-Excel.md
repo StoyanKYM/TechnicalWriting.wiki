@@ -15,6 +15,7 @@ Picture
 
 _**As a result, formatted table is created.**_
 
+
 ### Sort a Table
 To sort by any criteria wished, execute the following steps.
 
@@ -23,3 +24,18 @@ To sort by any criteria wished, execute the following steps.
 2. Click the arrow next to Last Name and click Sort A to Z.
 
 _**Result is data sorted by criteria.**_
+
+Filter a Table
+To filter a table, execute the following steps.
+
+1. Click the arrow next to Country and only check USA.
+
+_**Result is data filtered by criteria.**_
+
+
+### Total Row
+To display a total row at the end of the table, execute the following steps.
+
+1. First, select a cell inside the table. Next, on the Design tab, in the Table Style Options group, check Total Row.
+
+2. Click any cell in the last row to calculate the Total (Average, Count, Max, Min, Sum etc.) of a column. For example, calculate the sum of the Sales column.
