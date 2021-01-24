@@ -1,4 +1,4 @@
-# What are functions and formulas in Excel
+# What are Functions and Formulas in Excel
 A formula is an expression which calculates the value of a cell. Functions are predefined formulas and are already available in Excel.
 
 # Functions Overview
