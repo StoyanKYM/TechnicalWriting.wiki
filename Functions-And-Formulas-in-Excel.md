@@ -40,7 +40,7 @@ To Sum more than two numbers in Excel:
 3. Highlight(click and drag) all the cells you want to sum.
 4. Press Enter.
 
-**Result is the sum of the highlighted numbers**
+**Result is the sum of the highlighted numbers.**
 
 ### Min/Max Function
 To see the Min/Max value in a range of numbers:
