@@ -21,13 +21,13 @@ _**As a result, formatted table is created.**_
 
 
 ### Sort a Table
-To sort alphabetically, execute the following steps.
+To sort alphabetically, do the following step.
 
-1. Click the arrow next to the column name and click Sort A to Z.
+* Click the arrow next to the column name and click Sort A to Z.
 
-To sort by value size, execute the following steps.
+To sort by value size, do the following step.
 
-1. Click the arrow next to the column name and click Sort Smallest to Largest.
+* Click the arrow next to the column name and click Sort Smallest to Largest.
 
 _**Result is data sorted by criteria.**_
 
