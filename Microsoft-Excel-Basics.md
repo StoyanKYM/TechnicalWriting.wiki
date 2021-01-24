@@ -9,7 +9,7 @@ Spreadsheets are used to manipulate data
 Picture of Spreadsheet
 
 ### Rows and Columns
-They consist of numbered Rows and Columns.
+Spreadsheets consist of numbered Rows and Columns.
 
 ### Cells
 The intersection of a Column and a Row produces a Cell. Every Cell has a name.
@@ -22,11 +22,14 @@ By default Excel starts with one Sheet. Sheet or Sheets add up to a workbook.
 
 # Cell operations
 
-## Data input
-## To input data in a cell, press on the cell and type what you wish.
+## Data entry
+## To input data into a cell, press on the cell and type what you wish.
 
 ## Cell space
-If the text inside the cell is too big. Click in the right part of the cell and slide it.
+If the text inside the cell is too big. Click in the right part of the cell name and slide it.
+
+## Data redacting
+To redact data in a cell, double-click on it.
 
 ## Navigation
 To navigate to the different cells, you can press:
@@ -36,5 +39,5 @@ To navigate to the different cells, you can press:
 * Tab - to go one cell right
 * Shift + Tab - to go one cell left
 
-
+# Reference
 
