@@ -45,3 +45,14 @@ To display a total row at the end of the table, execute the following steps.
 2. Click any cell in the last row to calculate the Total (Average, Count, Max, Min, Sum etc.) of a column. For example, calculate the sum of the Sales column.
 
 # Reference
+
+To learn advanced topics in Excel you can check the following guides.
+
+
+* [Functions and Formulas in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Functions-And-Formulas-in-Excel)
+* [Filtering in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Filtering-in-Excel)
+
+To get started with excel, click on the following link.
+
+* [Getting Started with Excel ](https://github.com/StoyanKYM/TechnicalWriting/wiki/Starting-Up-with-Microsoft-Excel)
+* [Basics of Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Microsoft-Excel-Basics)
