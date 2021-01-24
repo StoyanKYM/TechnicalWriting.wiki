@@ -53,7 +53,7 @@ To change the data in a cell, double-click on it and type as you wish.
 # Saving
 To save and share your work for future modifications click "File", then "Save as" and pick preferred directory.
 
-# Reference
+# Reference List
 To learn advanced topics in Excel you can check the following guides.
 
 * [Functions and Formulas in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Functions-And-Formulas-in-Excel)
