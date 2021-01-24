@@ -6,8 +6,8 @@ Microsoft Excel is a spreadsheet developed by Microsoft and it is part of Micros
 - Basic Computer Literacy(dragging, clicking, double-clicking)
 - Microsoft Excel Software Installed(If you have Windows OS you already have Microsoft Office Installed by default)
 
-### Example of a Spreadsheet
-![Basic Spreadsheet](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/basic%20sheet.png)
+### Example of Spreadsheet
+![Example of a Spreadsheet](https://github.com/StoyanKYM/TechnicalWriting/blob/main/TechnicalWritingProject/basic%20sheet01.png)
 
 ## Opening Microsoft Excel
 There are many ways to open Excel.
