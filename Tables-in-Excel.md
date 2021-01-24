@@ -51,10 +51,9 @@ To display a total row at the end of the table, execute the following steps.
 
 _**Result is the total of a column.**_
 
-# Reference
+# Reference List
 
 To learn advanced topics in Excel you can check the following guides.
-
 
 * [Functions and Formulas in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Functions-And-Formulas-in-Excel)
 * [Filtering in Excel](https://github.com/StoyanKYM/TechnicalWriting/wiki/Filtering-in-Excel)
